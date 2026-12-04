@@ -865,7 +865,7 @@ class BmiTopoflowGlacier(BmiBase):
             raise ValueError("Time step (dt) must be positive before setting time bounds.")
 
         if end_dt < start_dt:
-            raise ValueError("End time must be strictly after start time.")
+            raise ValueError("End time must be later than start time.")
 
         total_seconds = float((end_dt - start_dt).total_seconds())
         n_full = int(np.floor(total_seconds / dt + 1e-12))
