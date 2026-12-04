@@ -63,7 +63,7 @@ examples = [
     "jupyterlab==4.5.11"
 ]
 tests = [
-    "pytest==8.4.1",
+    "pytest==9.0.3",
     "pytest-cov==6.1.1",
 ]
 
